@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 8px;
+        }
+        h3 {
+            color: #666;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 15px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+        }
+        .contact-info {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        .tip {
+            background-color: #fff8e1;
+            border-left: 4px solid #ffb300;
+            padding: 12px 16px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Help & Support</h1>
+        
+        <!-- ==================== Features ==================== -->
+        <h2>I. Features</h2>
+        
+        <h3>1.1 Dual-Camera Recording</h3>
+        <p>DualCam uses AVCaptureMultiCamSession technology to simultaneously activate two cameras and synthesize them in real time. Supported lens pairings:</p>
+        <ul>
+            <li><strong>Front + Rear Main</strong> — Most common for Vlogging and video calls</li>
+            <li><strong>Front + Ultra-Wide</strong> — Wider main view paired with selfie cam</li>
+            <li><strong>Rear Main + Ultra-Wide</strong> — Pure rear dual-cam, ideal for outdoor landscapes</li>
+        </ul>
+        <p>Devices that do not support multi-camera recording automatically fall back to <strong>single-lens dual aspect</strong> (one rear lens outputting both 9:16 and 16:9 frames).</p>
+        
+        <h3>1.2 Video Recording & Photo Mode</h3>
+        <p>The bottom-right button toggles between <strong>Video mode</strong> and <strong>Photo mode</strong>:</p>
+        <ul>
+            <li><strong>Video Mode</strong>: Tap the shutter to start recording. You can pause/resume during recording. A red dot timer and current frame rate appear at the top in real time.</li>
+            <li><strong>Photo Mode</strong>: Tap the shutter to take a photo, with flash support (Off / On / Auto).</li>
+        </ul>
+        
+        <h3>1.3 Four Layout Templates</h3>
+        <p>The <strong>template wheel</strong> on the bottom right (tap or swipe up/down) cycles through 4 layouts:</p>
+        <ul>
+            <li><strong>Picture-in-Picture (PiP)</strong> — Full-screen main view + small window in the top-right corner, draggable and resizable</li>
+            <li><strong>Split Left/Right</strong> — Two views side by side, each taking half the width</li>
+            <li><strong>Split Top/Bottom</strong> — Two views stacked vertically, each taking half the height</li>
+            <li><strong>Single-Lens Dual Aspect</strong> — One rear lens outputting both 9:16 and 16:9 frames</li>
+        </ul>
+        
+        <h3>1.4 PiP Window Style</h3>
+        <p>The "Picture-in-Picture" section in Settings provides complete customization:</p>
+        <ul>
+            <li><strong>Shape</strong>: Rounded rectangle, Square, Circle, Triangle, Star, Heart (6 options)</li>
+            <li><strong>Border Color</strong>: 7 preset quick colors + system color picker for custom colors</li>
+            <li><strong>Border Opacity</strong>: 0% – 100% slider</li>
+            <li><strong>Border Width</strong>: 0 – 10pt slider</li>
+        </ul>
+        <p>The style panel also lets you adjust child view <strong>corner radius</strong>, split <strong>gap</strong>, <strong>front camera mirroring</strong>, and one-tap <strong>swap views</strong>.</p>
+        
+        <h3>1.5 Floating Control Menu</h3>
+        <p>Tap the floating orb on the right side of the screen to expand 5 professional control panels upward:</p>
+        <ul>
+            <li><strong>Exposure</strong> — Independently adjust exposure for each view</li>
+            <li><strong>Zoom</strong> — Pinch to zoom lens focal length</li>
+            <li><strong>Beauty</strong> — Skin smoothing + whitening intensity (0-100 each)</li>
+            <li><strong>White Balance</strong> — Per-view independent presets: Auto / Natural / Daylight / Cloudy / Tungsten / Fluorescent / Locked</li>
+            <li><strong>Focus</strong> — Manual focus + face tracking toggle</li>
+        </ul>
+        <p>The floating orb can be dragged freely on screen, or disabled entirely in Settings.</p>
+        
+        <h3>1.6 Teleprompter</h3>
+        <p>Expand the Teleprompter panel from the floating menu to scroll script lines while recording Vlogs.</p>
+        
+        <h3>1.7 Independent Focus & AE/AF Lock</h3>
+        <ul>
+            <li><strong>Tap</strong> either view → auto-focus and adjust exposure for that view only</li>
+            <li><strong>Long-press ~0.4s</strong> → Lock AE/AF (focus reticle turns yellow + "Locked" hint)</li>
+            <li>Long-press again → Unlock</li>
+            <li>Enable <strong>Face Tracking</strong> assistance while locked</li>
+        </ul>
+        
+        <h3>1.8 Pro Upgrade</h3>
+        <p>The Settings screen has a Pro upgrade banner at the top, unlocking advanced dual-camera features.</p>
+        
+        <!-- ==================== Settings Guide ==================== -->
+        <h2>II. Settings Guide</h2>
+        
+        <h3>2.1 Display</h3>
+        <ul>
+            <li><strong>Default Aspect Ratio</strong> — 16:9 / 4:3 / 1:1, applied automatically at launch</li>
+            <li><strong>Grid</strong> — Rule-of-thirds composition guide</li>
+            <li><strong>Level</strong> — Screen tilt indicator</li>
+            <li><strong>Floating Menu</strong> — Disable to hide the right-side orb in the viewfinder</li>
+            <li><strong>Small Window</strong> — Disable to hide the PiP small window</li>
+        </ul>
+        
+        <h3>2.2 Camera Settings</h3>
+        <ul>
+            <li><strong>Camera Lens</strong> — Toggle between Rear Main / Ultra-Wide (Pro model exclusive)</li>
+            <li><strong>Countdown</strong> — Off / 3s / 5s / 10s</li>
+            <li><strong>Stabilization</strong> — Off / Standard / Cinematic</li>
+            <li><strong>Flash</strong> — Off / On / Auto (effective in Photo mode)</li>
+            <li><strong>Mirror Front Camera</strong> — On/Off</li>
+        </ul>
+        
+        <h3>2.3 Photo Save Settings</h3>
+        <ul>
+            <li><strong>Save 1 Photo</strong> — Single composite photo output</li>
+            <li><strong>Save 3 Photos</strong> — Composite photo + 1 independent photo from each lens</li>
+            <li><strong>Photo Quality</strong> — Choose from 720p / 1080p / 4K based on device capability</li>
+            <li><strong>Photo Format</strong> — HEIF (smaller file size) / JPEG</li>
+        </ul>
+        
+        <h3>2.4 Video Recording Settings</h3>
+        <ul>
+            <li><strong>Save 1 Video</strong> — Single composite video file output</li>
+            <li><strong>Save 3 Videos</strong> — Composite video + 1 independent video from each lens</li>
+            <li><strong>Frame Rate</strong> — 24 / 25 / 30 / 60 fps (unavailable options are grayed out based on hardware capability at current resolution)</li>
+            <li><strong>Video Quality</strong> — 720p / 1080p / 4K</li>
+            <li><strong>Video Format</strong> — MOV / MP4</li>
+            <li><strong>Video Codec</strong> — H.264 (better compatibility) / HEVC (smaller file size)</li>
+        </ul>
+        <div class="tip">Tip: HEVC (MOV) produces smaller files, but some editing software may require HEVC support.</div>
+        
+        <!-- ==================== FAQ ==================== -->
+        <h2>III. Frequently Asked Questions</h2>
+        
+        <h3>3.1 What does "This device does not support multi-camera recording" mean?</h3>
+        <p>Your device does not support AVCaptureMultiCamSession. The App automatically falls back to <strong>single-lens dual aspect</strong> mode. All iPhone 11 Pro and newer models support multi-camera recording.</p>
+        
+        <h3>3.2 Why is my recorded video silent?</h3>
+        <p>Silent videos are recorded when microphone permission is denied. Go to "System Settings → DualCam → Microphone" to enable it, then record again.</p>
+        
+        <h3>3.3 Why doesn't the flash work in video mode?</h3>
+        <p>Video mode has no shutter-synchronized flash. DualCam switches the flash to <strong>constant fill light</strong> (flashlight mode). If it still doesn't turn on, check if flash setting is set to "On".</p>
+        
+        <h3>3.4 Why can't I find my video/photo in the Photos app?</h3>
+        <ul>
+            <li>Check that "System Settings → DualCam → Photos" permission is enabled</li>
+            <li>Verify the save mode setting (Save 1 / Save 3); the 3-video mode outputs composite + independent clips</li>
+        </ul>
+        
+        <h3>3.5 Why does recording stop automatically?</h3>
+        <p>The App has automatic protection mechanisms:</p>
+        <ul>
+            <li>Recording stops automatically when the device thermal state enters <strong>critical</strong> and saves the current content</li>
+            <li>Wait for the device to cool down before recording; avoid charging while recording</li>
+        </ul>
+        
+        <h3>3.6 How do I pause during recording?</h3>
+        <p>During recording, the shutter button turns red and a <strong>Pause/Resume</strong> button appears on the right. When paused, the shutter icon becomes double vertical lines. Resumed recordings are automatically merged into one continuous video.</p>
+        
+        <h3>3.7 How do I restore denied permissions?</h3>
+        <p>Go to "System Settings → DualCam" and enable "Camera", "Microphone", and "Photos" permissions as needed. Once camera permission is enabled, the App automatically enters the recording interface when you return.</p>
+        
+        <h3>3.8 How do I switch front/rear camera?</h3>
+        <p>Use the <strong>flip button</strong> (circular arrow icon) on the far right of the bottom bar to quickly switch front and rear cameras without going into Settings.</p>
+        
+        <h3>3.9 How do I adjust white balance?</h3>
+        <p>Tap the floating orb on the right → choose the White Balance panel. Each view can be set independently: Auto / Natural (5200K) / Daylight (5500K) / Cloudy (6500K) / Tungsten (3200K) / Fluorescent (4000K) / Lock current color temperature.</p>
+        
+        <h3>3.10 Where is the beauty feature?</h3>
+        <p>Tap the floating orb on the right → choose the <strong>Beauty panel</strong>. You can independently adjust skin smoothing and whitening intensity. Default recommended values: Smooth 51 / White 50.</p>
+        
+        <!-- ==================== Contact ==================== -->
+        <h2>IV. Contact Us</h2>
+        
+        <div class="contact-info">
+            <h3>4.1 Technical Support</h3>
+            <p>If you encounter any issues while using DualCam, or have feature suggestions and feedback, please contact us:</p>
+            <ul>
+                <li>Email: 417637235@qq.com</li>
+            </ul>
+            
+            <h3>4.2 Feedback & Suggestions</h3>
+            <p>Every piece of feedback helps us improve DualCam. We welcome your suggestions for new features or any issues you encounter.</p>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 DualCam. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
